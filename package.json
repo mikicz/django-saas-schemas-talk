@@ -7,7 +7,7 @@
   "packageManager": "pnpm@12.31.0",
   "dependencies": {
     "@slidev/cli": "^51.8.0",
-    "playwright-chromium": "^1.52.0",
+    "playwright-chromium": "^1.66.1",
     "slidev-theme-dracula": "^0.2.0"
   },
   "scripts": {
