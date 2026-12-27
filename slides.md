@@ -4,6 +4,7 @@ download: true
 theme: dracula
 highlighter: shiki
 favicon: '/favicon.png'
+preloadImages: false
 fonts:
   sans: "Barlow"
 ---
