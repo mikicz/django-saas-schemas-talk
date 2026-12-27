@@ -1,8 +1,5 @@
-allowBuilds:
-  esbuild: true
-  playwright-chromium: true
+# only install versions published at least 7 days ago (in minutes)
+minimumReleaseAge: 10080
 
-overrides:
-  # vitepress-twoslash 3.x is published with an empty range for this dependency,
-  # which would otherwise resolve to the latest, incompatible major version
-  '@shikijs/vitepress-twoslash>@shikijs/twoslash': ^3.0.0
+allowBuilds:
+  playwright-chromium: true
