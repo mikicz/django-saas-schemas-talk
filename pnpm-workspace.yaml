@@ -1,0 +1,8 @@
+allowBuilds:
+  esbuild: true
+  playwright-chromium: true
+
+overrides:
+  # vitepress-twoslash 3.x is published with an empty range for this dependency,
+  # which would otherwise resolve to the latest, incompatible major version
+  '@shikijs/vitepress-twoslash>@shikijs/twoslash': ^3.0.0
